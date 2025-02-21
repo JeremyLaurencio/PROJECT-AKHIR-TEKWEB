@@ -1,0 +1,139 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2FF82293-8AB4-E441-8873-3840B4452B75" name="REVIEW">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:18:03 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rating" id="AC6D372F-5E03-A414-1985-15C815C3D244">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:19:00 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="comment" id="23CEC1EA-7125-17BA-7824-734B387FA6A1">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:19:05 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="review_date" id="6B5BF487-F453-E605-516C-0A744A7C2454">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:19:27 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="food_name" id="847681DE-4D61-5191-3BAF-A1BCA74036F2">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:26:24 UTC</createdTime>
+<generatorID>025E07DF-6A2C-41CA-20BF-58C960E7A0F4</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>69C58837-1F17-7727-82DC-9A6244FBAF4D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="beverage_name" id="7549E67C-2E1B-8423-4DFE-4EAAE7B2FF4E">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:26:24 UTC</createdTime>
+<generatorID>025E07DF-6A2C-41CA-20BF-58C960E7A0F4</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>03C6740D-94AD-55BC-5C31-DD7C98FD7412</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="speciality_menu" id="7DCD34D8-330A-E558-57A0-7D2DBF8728AB">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:26:24 UTC</createdTime>
+<generatorID>025E07DF-6A2C-41CA-20BF-58C960E7A0F4</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>A2EF6F6B-FF6C-1704-A538-FD37E6D29B89</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="snack_name" id="942411D1-5551-EDE5-760B-6FF504135EEA">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:26:24 UTC</createdTime>
+<generatorID>025E07DF-6A2C-41CA-20BF-58C960E7A0F4</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>E53F697A-DAD5-D20C-07A3-F06AA21823AB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="name_member" id="12BEDE27-9479-0A22-B48D-59F03DF12145">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:26:40 UTC</createdTime>
+<generatorID>FDB249A5-1AEA-D3A8-2888-DBA8FD2BB328</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>55B50C0C-FEC7-DBAC-DC06-5B6E6D63EFED</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="phone_number" id="61E707F7-CD83-64C6-EF48-EF41BC4B2A62">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:26:40 UTC</createdTime>
+<generatorID>FDB249A5-1AEA-D3A8-2888-DBA8FD2BB328</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>A12935D2-DF31-C7EB-D35B-F76A10EE4B61</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

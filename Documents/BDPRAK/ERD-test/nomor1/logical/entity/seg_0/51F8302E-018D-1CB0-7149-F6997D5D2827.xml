@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="51F8302E-018D-1CB0-7149-F6997D5D2827" name="MEMBER">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:47:00 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="name_member" id="55B50C0C-FEC7-DBAC-DC06-5B6E6D63EFED">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:49:12 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="join_date" id="1CDFD04A-D524-61B3-2ECE-BC19650B4846">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:49:41 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="phone_number" id="A12935D2-DF31-C7EB-D35B-F76A10EE4B61">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:50:03 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="favourite_dish" id="F13769E5-70B8-2721-2AB0-6B187E3644C2">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:50:37 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1A7F38D8-D441-31B1-36BD-AE97756EE0F0" name="MEMBER PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:53:06 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>55B50C0C-FEC7-DBAC-DC06-5B6E6D63EFED</attributeRef>
+<attributeRef>A12935D2-DF31-C7EB-D35B-F76A10EE4B61</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

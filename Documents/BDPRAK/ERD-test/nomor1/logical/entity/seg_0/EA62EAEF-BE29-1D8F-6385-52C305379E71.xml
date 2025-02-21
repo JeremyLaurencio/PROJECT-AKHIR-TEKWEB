@@ -1,0 +1,69 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EA62EAEF-BE29-1D8F-6385-52C305379E71" name="RESTAURANT">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:39:15 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="restaurant_name" id="153E6AE0-CDE3-8122-B8FA-A04461E0A1A1">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:41:15 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="restaurant_type" id="B18DB4A5-665A-0AD7-33EA-10604D5C81C8">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:41:34 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="location_resto" id="E011548A-D039-3822-C6B6-8BB306583415">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:41:46 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="AF973EA3-1D4E-49D0-43FC-E9356E85ED6B" name="Restoran PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:04:50 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>153E6AE0-CDE3-8122-B8FA-A04461E0A1A1</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

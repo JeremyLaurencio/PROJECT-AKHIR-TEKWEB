@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7BC89CEF-BA61-313B-7878-3D8359B78949" name="MENU">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:58:30 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="speciality_menu" id="A2EF6F6B-FF6C-1704-A538-FD37E6D29B89">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:58:34 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="food_name" id="69C58837-1F17-7727-82DC-9A6244FBAF4D">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:58:52 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="beverage_name" id="03C6740D-94AD-55BC-5C31-DD7C98FD7412">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:59:49 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="snack_name" id="E53F697A-DAD5-D20C-07A3-F06AA21823AB">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:00:45 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="restaurant_name" id="1038B0EF-3A0F-A035-27FC-FC5D6757D4DE">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 09:22:23 UTC</createdTime>
+<generatorID>80094935-12A6-E715-694F-D83AE19E5C3C</generatorID>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<referedAttribute>153E6AE0-CDE3-8122-B8FA-A04461E0A1A1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="417EFAD3-093C-8BC5-409B-AFDA273D195B" name="MENU PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:59:47 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>69C58837-1F17-7727-82DC-9A6244FBAF4D</attributeRef>
+<attributeRef>03C6740D-94AD-55BC-5C31-DD7C98FD7412</attributeRef>
+<attributeRef>A2EF6F6B-FF6C-1704-A538-FD37E6D29B89</attributeRef>
+<attributeRef>E53F697A-DAD5-D20C-07A3-F06AA21823AB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
