@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="65F1B538-7859-F4B8-6C8B-694403C0D92C" name="UJIAN">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:38:59 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_ujian" id="8B1AE002-B3A7-4B16-CD87-DB818931E56B">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:39:13 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_ujian" id="1DA45318-0337-3226-D43B-EE2E0AA7870B">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:39:21 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal_ujian" id="3C7DACDC-813F-B3CC-2CB8-7EB624AF7DA7">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:39:34 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_siswa" id="BEB2C875-7783-F142-BA44-6CA23A8DD9B5">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-28 00:01:28 UTC</createdTime>
+<generatorID>A9437D9E-2692-A4C6-E657-B8726512C5F0</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>B140EE4D-A49D-D614-364B-31691ABF3561</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CDD0D01B-81CF-369C-CE5B-78188717EC0F" name="UJIAN PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:39:20 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8B1AE002-B3A7-4B16-CD87-DB818931E56B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

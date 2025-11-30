@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="20E82743-7CB8-C07C-1644-AA2F8D120A7F" name="DAFTAR_EKSKUL">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:11:37 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_ekskul" id="C49034D4-6BF7-F5E2-8D63-0B1BC40A9C28">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:11:46 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal_lahir" id="63553F39-6F80-38DE-A290-A3BA0BB27E1A">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:11:54 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_ekskul1" id="0BCD7F80-84B7-AE49-5B9B-ADE47FCA15BA">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:13:27 UTC</createdTime>
+<generatorID>355AA728-335D-10FB-44FD-B9E9AEE37889</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>A2ADE3CB-8FA0-5ABE-6791-411673BDFB59</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E1A44806-DDD9-59B3-F713-777BA147D1B0" name="DAFTAR_EKSKUL PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:11:53 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C49034D4-6BF7-F5E2-8D63-0B1BC40A9C28</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

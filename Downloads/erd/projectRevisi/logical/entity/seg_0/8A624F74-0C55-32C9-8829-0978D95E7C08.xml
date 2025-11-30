@@ -1,0 +1,158 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8A624F74-0C55-32C9-8829-0978D95E7C08" name="SISWA">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:09:43 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_siswa" id="B140EE4D-A49D-D614-364B-31691ABF3561">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:03 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_lengkap" id="279D3702-949F-431B-AE82-886FD4C84D13">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:10 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tempat_tanggal_lahir" id="8C59FF9D-35C2-A6C5-C046-369693971D47">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:22 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="alamat" id="4D032FFE-5105-42CD-D682-86CB6DB4FBD2">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:37 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="kelamin" id="005D05CE-4197-43FE-45AD-52FDA971CA62">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:50 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="A5985032-3F8D-F124-AABB-E1636B4E5ABC">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:58 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="no_hp" id="52A70383-FDD5-C93D-9855-5674958CE3A6">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:11:13 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pengajar" id="3D1E1239-395C-3116-ADD1-16CCCB0EDE4B">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:43:12 UTC</createdTime>
+<generatorID>9A267045-EDD9-F36C-4332-91FDB36A28CD</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>815F9344-AC5F-CBCF-6741-F236189C23F2</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_ekskul" id="CECAE19A-B368-7C1E-6A94-D923780CE78D">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:51:20 UTC</createdTime>
+<generatorID>562674D9-6597-7432-9F2D-FD652657E8F2</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>C49034D4-6BF7-F5E2-8D63-0B1BC40A9C28</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_kelas" id="D868781F-75A5-A83C-2145-012B1A5667E1">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-28 00:11:15 UTC</createdTime>
+<generatorID>F51BEC60-2F1A-5D8B-483B-8D4C4A43BA92</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>4519ADCD-7623-73C5-7FC2-A53B98190AC2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="24B714F9-4CE5-F157-0B1B-D3BB2ED967B4" name="SISWA PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:10:12 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B140EE4D-A49D-D614-364B-31691ABF3561</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

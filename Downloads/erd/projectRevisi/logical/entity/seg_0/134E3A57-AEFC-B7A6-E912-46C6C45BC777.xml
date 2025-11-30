@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="134E3A57-AEFC-B7A6-E912-46C6C45BC777" name="MATA_PELAJARAN">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:00:53 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_mapel" id="F715CC00-DC20-7A16-F775-DBF51DA5EC34">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:01:01 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_mapel" id="378C86ED-6D97-C6BF-D4D6-C229CB357904">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:01:11 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="deskripsi_mapel" id="B65AAB31-6FB3-13B4-287A-75509CE32A5E">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:01:20 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pengajar" id="F2AEC00B-264D-47A9-B96F-E415E1DB35B8">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:43:12 UTC</createdTime>
+<generatorID>DA05B61D-FAA8-5151-DE84-B22325ADAF90</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>815F9344-AC5F-CBCF-6741-F236189C23F2</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="540E4F27-3D66-0C07-DD65-F88FE9D59D8C" name="MATA_PELAJARAN PK">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 02:01:10 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F715CC00-DC20-7A16-F775-DBF51DA5EC34</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

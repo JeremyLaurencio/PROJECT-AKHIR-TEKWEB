@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="153BDA54-8412-C538-F605-58DBEE3D1979" name="DETAIL_RAPOR">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:36:50 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_detail" id="6C466641-CD6A-F85C-AE42-6813B11553FB">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:37:00 UTC</createdTime>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pengajar" id="D3E0DD58-2F80-99E4-96D0-A3FA6513018F">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 23:43:12 UTC</createdTime>
+<generatorID>1B75E5A7-455F-0362-72F0-20235E38E9F8</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>815F9344-AC5F-CBCF-6741-F236189C23F2</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_mapel" id="FB8B2F92-4675-18DC-5743-6E15B79BFCA6">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-28 00:08:28 UTC</createdTime>
+<generatorID>5E4D41AC-DD22-82E3-FF55-8BE3B58D2785</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>F715CC00-DC20-7A16-F775-DBF51DA5EC34</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_rapor" id="7B3D7F08-5300-39B8-3BA6-C26726372506">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-28 00:08:58 UTC</createdTime>
+<generatorID>3016B999-4CD8-2D1C-FF1E-B8549B753DA1</generatorID>
+<ownerDesignName>projectRevisi</ownerDesignName>
+<engineerTo>
+<item key="7EA76A27-CD05-5806-39FA-B3ABD9534C28" value="true"/>
+</engineerTo>
+<referedAttribute>8A7495E8-C8A4-BAD9-EB92-499410E7F5D5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

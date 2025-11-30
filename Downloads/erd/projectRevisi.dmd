@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="projectRevisi" id="16CF9AA2-AAD0-1C5C-BA97-1632F9710417" version="3.5">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-05-27 01:52:04 UTC</createdTime>
+<ownerDesignName>project</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>16CF9AA2-AAD0-1C5C-BA97-1632F9710417</designId>
+</OSDM_Design>

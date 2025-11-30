@@ -27,18 +27,6 @@
 <logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="join_date" id="1CDFD04A-D524-61B3-2ECE-BC19650B4846">
-<createdBy>LAAA</createdBy>
-<createdTime>2025-02-21 08:49:41 UTC</createdTime>
-<ownerDesignName>nomor1</ownerDesignName>
-<engineerTo>
-<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="phone_number" id="A12935D2-DF31-C7EB-D35B-F76A10EE4B61">
 <createdBy>LAAA</createdBy>
 <createdTime>2025-02-21 08:50:03 UTC</createdTime>
@@ -51,6 +39,18 @@
 <logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="join_date" id="1CDFD04A-D524-61B3-2ECE-BC19650B4846">
+<createdBy>LAAA</createdBy>
+<createdTime>2025-02-21 08:49:41 UTC</createdTime>
+<ownerDesignName>nomor1</ownerDesignName>
+<engineerTo>
+<item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="favourite_dish" id="F13769E5-70B8-2721-2AB0-6B187E3644C2">
 <createdBy>LAAA</createdBy>
 <createdTime>2025-02-21 08:50:37 UTC</createdTime>
@@ -58,6 +58,7 @@
 <engineerTo>
 <item key="59E0835E-A84D-E3BB-CA51-9072633E4C6E" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
